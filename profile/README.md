@@ -10,7 +10,7 @@
 - **QA и безопасность** — unit / E2E / нагрузочное тестирование и аудит кода.
 
 ## Открытые проекты
-- [SeamForge](https://github.com/Aviello-Studio/seamforge) — десктопная утилита для бесшовных аудиолупов (Tauri v2 + Rust).
+- [SeamForge](https://github.com/Aviello-Studio/seamforge) — студия для создания бесшовных музыкальных аудиопетель (Tauri v2 + Rust DSP). [Попробовать в браузере (WebAssembly)](https://aviello.net/project/seamforge/)
 
 ## Контакты
 - Сайт: [aviello.net](https://aviello.net/)
